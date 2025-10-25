@@ -2,6 +2,28 @@
 
 A high-performance Node.js Express API that converts CSV files to JSON format with nested object support and stores them in Supabase PostgreSQL database. Features custom CSV parsing logic, efficient batch processing, and automated age distribution reporting.
 
+## Live Demo
+
+**API Base URL**: https://csv-to-json-api-ud20.onrender.com
+
+**Health Check**:
+
+```bash
+curl https://csv-to-json-api-ud20.onrender.com/api/health/db
+```
+
+**Upload CSV File**
+
+```bash
+curl -X POST -F "csvfile=@sample.csv" https://csv-to-json-api-ud20.onrender.com/api/upload
+```
+
+**Get Statistics**
+
+```bash
+curl https://csv-to-json-api-ud20.onrender.com/api/stats
+```
+
 ## Features
 
 - **Custom CSV Parser** - No external libraries, handles nested properties with dot notation
@@ -47,7 +69,7 @@ csv-transformer-api/
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/sagarmanchakatla/csv_to_json_api.git
 cd csv-transformer-api
 
 # Install dependencies
@@ -238,4 +260,7 @@ Priya,Sharma,28,45 Sky Apartments,MG Road,Bangalore,Karnataka,female,MBBS
    - Normal for 50,000+ records
    - Check database performance
    - Monitor server resources
-# csv_to_json_api
+
+**Live API: https://csv-to-json-api-ud20.onrender.com**
+
+**GitHub Repository: https://github.com/sagarmanchakatla/csv_to_json_api**
